@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "exercises": [
+    {
+      "id": "pulley-frente",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Pulley frente"
+      },
+      "primaryMuscles": [
+        "latissimus-dorsi"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "brachialis",
+        "rhomboids",
+        "middle-trapezius"
+      ],
+      "bodyParts": [
+        "back"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "remada-baixa-neutra",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Remada baixa neutra"
+      },
+      "primaryMuscles": [
+        "latissimus-dorsi",
+        "rhomboids"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "brachialis",
+        "middle-trapezius"
+      ],
+      "bodyParts": [
+        "back"
+      ],
+      "equipment": [
+        "cable-machine",
+        "close-grip-handle"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "remada-no-aparelho-pronada",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Remada no aparelho pronada"
+      },
+      "primaryMuscles": [
+        "rhomboids",
+        "middle-trapezius"
+      ],
+      "secondaryMuscles": [
+        "latissimus-dorsi",
+        "biceps",
+        "rear-deltoids"
+      ],
+      "bodyParts": [
+        "back"
+      ],
+      "equipment": [
+        "rowing-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "remada-no-aparelho-supinada",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Remada no aparelho supinada"
+      },
+      "primaryMuscles": [
+        "latissimus-dorsi",
+        "rhomboids"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "brachialis",
+        "middle-trapezius"
+      ],
+      "bodyParts": [
+        "back"
+      ],
+      "equipment": [
+        "rowing-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "crucifixo-inverso-na-maquina",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Crucifixo inverso na máquina"
+      },
+      "primaryMuscles": [
+        "rear-deltoids"
+      ],
+      "secondaryMuscles": [
+        "rhomboids",
+        "middle-trapezius"
+      ],
+      "bodyParts": [
+        "shoulders",
+        "back"
+      ],
+      "equipment": [
+        "reverse-pec-deck-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "encolhimento-com-barra",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Encolhimento com barra"
+      },
+      "primaryMuscles": [
+        "upper-trapezius"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "back",
+        "shoulders"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "rosca-concentrada",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Rosca concentrada"
+      },
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "brachialis",
+        "brachioradialis"
+      ],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "rosca-martelo-com-halter",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Rosca martelo com halter"
+      },
+      "primaryMuscles": [
+        "brachialis",
+        "brachioradialis"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "rosca-biceps-no-banco-inclinado",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Rosca bíceps no banco inclinado"
+      },
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "brachialis",
+        "brachioradialis"
+      ],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "dumbbell",
+        "incline-bench"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "esteira",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Esteira"
+      },
+      "primaryMuscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "cardio"
+      ],
+      "equipment": [
+        "treadmill"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "crucifixo-45",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Crucifixo 45°"
+      },
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "anterior-deltoids"
+      ],
+      "bodyParts": [
+        "chest",
+        "shoulders"
+      ],
+      "equipment": [
+        "incline-bench",
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "supino-inclinado-com-halter",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Supino inclinado com halter"
+      },
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "anterior-deltoids",
+        "triceps"
+      ],
+      "bodyParts": [
+        "chest",
+        "shoulders",
+        "arms"
+      ],
+      "equipment": [
+        "incline-bench",
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "crucifixo-na-maquina",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Crucifixo na máquina"
+      },
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "anterior-deltoids"
+      ],
+      "bodyParts": [
+        "chest",
+        "shoulders"
+      ],
+      "equipment": [
+        "pec-deck-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "supino-reto-com-barra",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Supino reto com barra"
+      },
+      "primaryMuscles": [
+        "pectoralis-major"
+      ],
+      "secondaryMuscles": [
+        "anterior-deltoids",
+        "triceps"
+      ],
+      "bodyParts": [
+        "chest",
+        "shoulders",
+        "arms"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "elevacao-lateral",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Elevação lateral"
+      },
+      "primaryMuscles": [
+        "lateral-deltoids"
+      ],
+      "secondaryMuscles": [
+        "supraspinatus"
+      ],
+      "bodyParts": [
+        "shoulders"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "desenvolvimento-na-maquina",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Desenvolvimento na máquina"
+      },
+      "primaryMuscles": [
+        "anterior-deltoids",
+        "lateral-deltoids"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "bodyParts": [
+        "shoulders",
+        "arms"
+      ],
+      "equipment": [
+        "shoulder-press-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "triceps-testa",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Tríceps testa"
+      },
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "ez-bar"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "triceps-corda-no-cross-over",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Tríceps corda no cross over"
+      },
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "cable-machine",
+        "rope-attachment"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "triceps-frances-unilateral",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Tríceps francês unilateral"
+      },
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "arms"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "leg-press-inclinado",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Leg press inclinado"
+      },
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings",
+        "adductors"
+      ],
+      "bodyParts": [
+        "legs",
+        "glutes"
+      ],
+      "equipment": [
+        "45-degree-leg-press"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "panturrilha-no-leg-press",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Panturrilha no leg press"
+      },
+      "primaryMuscles": [
+        "gastrocnemius",
+        "soleus"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "calves"
+      ],
+      "equipment": [
+        "45-degree-leg-press"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "banco-extensor",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Banco extensor"
+      },
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "legs"
+      ],
+      "equipment": [
+        "leg-extension-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "banco-extensor-unilateral",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Banco extensor unilateral"
+      },
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "legs"
+      ],
+      "equipment": [
+        "leg-extension-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "hack",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Hack"
+      },
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "bodyParts": [
+        "legs",
+        "glutes"
+      ],
+      "equipment": [
+        "hack-squat-machine"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "banco-abdutor",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Banco abdutor"
+      },
+      "primaryMuscles": [
+        "gluteus-medius",
+        "gluteus-minimus"
+      ],
+      "secondaryMuscles": [
+        "gluteus-maximus"
+      ],
+      "bodyParts": [
+        "glutes",
+        "hips"
+      ],
+      "equipment": [
+        "hip-abduction-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "banco-adutor",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Banco adutor"
+      },
+      "primaryMuscles": [
+        "hip-adductors"
+      ],
+      "secondaryMuscles": [],
+      "bodyParts": [
+        "legs",
+        "hips"
+      ],
+      "equipment": [
+        "hip-adduction-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "banco-flexor",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Banco flexor"
+      },
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "gastrocnemius"
+      ],
+      "bodyParts": [
+        "legs"
+      ],
+      "equipment": [
+        "seated-leg-curl-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "mesa-flexora",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Mesa flexora"
+      },
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "gastrocnemius"
+      ],
+      "bodyParts": [
+        "legs"
+      ],
+      "equipment": [
+        "lying-leg-curl-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "flexao-de-joelhos-em-pe",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Flexão de joelhos em pé"
+      },
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "gastrocnemius"
+      ],
+      "bodyParts": [
+        "legs"
+      ],
+      "equipment": [
+        "standing-leg-curl-machine"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "salto-maximo",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Salto máximo"
+      },
+      "primaryMuscles": [
+        "quadriceps",
+        "glutes",
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "salto-horizontal",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Salto horizontal"
+      },
+      "primaryMuscles": [
+        "glutes",
+        "quadriceps",
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "afundo-explosivo",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Afundo explosivo"
+      },
+      "primaryMuscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "calves",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "agachamento-explosivo",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Agachamento explosivo"
+      },
+      "primaryMuscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "calves",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "toque-na-caixa-unilateral",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Toque na caixa unilateral"
+      },
+      "primaryMuscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "calves",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "box",
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "flexao-nordica",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Flexão nórdica"
+      },
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "calves",
+        "core"
+      ],
+      "bodyParts": [
+        "legs",
+        "plyometrics"
+      ],
+      "equipment": [
+        "bodyweight",
+        "ankle-anchor"
+      ],
+      "difficulty": "advanced",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "abdominal-curtinho",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Abdominal curtinho"
+      },
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "obliques"
+      ],
+      "bodyParts": [
+        "core",
+        "abdomen"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "abdominal-explosivo",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Abdominal explosivo"
+      },
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "obliques",
+        "hip-flexors"
+      ],
+      "bodyParts": [
+        "core",
+        "abdomen"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "abdominal-infra",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Abdominal infra"
+      },
+      "primaryMuscles": [
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "bodyParts": [
+        "core",
+        "abdomen"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "canoa",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Canoa"
+      },
+      "primaryMuscles": [
+        "rectus-abdominis",
+        "transverse-abdominis"
+      ],
+      "secondaryMuscles": [
+        "obliques",
+        "hip-flexors"
+      ],
+      "bodyParts": [
+        "core",
+        "abdomen"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "intermediate",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    },
+    {
+      "id": "prancha",
+      "source": "personal-catalog",
+      "sourceId": null,
+      "name": {
+        "pt-BR": "Prancha"
+      },
+      "primaryMuscles": [
+        "transverse-abdominis",
+        "rectus-abdominis"
+      ],
+      "secondaryMuscles": [
+        "obliques",
+        "glutes",
+        "shoulders"
+      ],
+      "bodyParts": [
+        "core",
+        "abdomen"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "instructions": {
+        "pt-BR": []
+      },
+      "media": {
+        "type": "gif",
+        "url": "",
+        "source": "",
+        "attribution": "",
+        "license": ""
+      },
+      "attribution": null,
+      "isActive": true
+    }
+  ]
+}
